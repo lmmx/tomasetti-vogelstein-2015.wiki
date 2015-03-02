@@ -1,0 +1,3 @@
+Aaron Quinlan cleaned up Yaniv Erlich's csv data pulled from the (PDF!) supplementary table S1.
+
+I forked Aaron's tsv [here](https://gist.github.com/lmmx/4ab13755925e068d2999), stored under `data/processing-intermediates` as `aq-table-s1.tsv`. Yaniv's was converted to tab-separated and stored as `table-s1.tsv`, then re-exported with Unix/Linux newlines as `table-s1-linux-lines.tsv`, and both this and Aaron's compared & generally tinkered with to get the final version under the `data` directory.
